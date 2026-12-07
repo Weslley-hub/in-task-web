@@ -5,7 +5,7 @@ Aplicação web do InTask, um gerenciador de tarefas. A tela principal mostra as
 - **Lista**: tarefas em linha, com filtro por situação (Todas, Pendentes, Concluídas).
 - **Quadro**: colunas Pendentes e Concluídas; arrastar um cartão para a outra coluna muda o status da tarefa (`PUT /api/tasks/{id}`). No celular, segure o cartão por um instante antes de arrastar.
 
-Adicionar e editar abrem um formulário em modal, e excluir pede confirmação. Fala apenas com o API Gateway, via HTTP/REST com JSON.
+Adicionar e editar abrem um formulário em modal, e excluir pede confirmação. Fala apenas com o API Gateway, via HTTP/REST com JSON. O histórico de eventos fica no backend (History Service) e é demonstrado fora desta UI.
 
 ## Rodar localmente
 
@@ -30,7 +30,7 @@ Acesse `http://localhost:5173`. O Gateway libera CORS para essa origem por padr�
 
 `Task`: `{ id, title, description, status: "pending" | "completed", createdAt, updatedAt }`.
 
-Concluir e reabrir usam o mesmo `PUT`, mudando apenas `status`. Enquanto o Task Service não expõe `ListTasks`, `UpdateTask` e `DeleteTask`, o Gateway responde `501` nessas rotas e a tela de tarefas mostra o estado de erro com "Tentar novamente".
+Concluir e reabrir usam o mesmo `PUT`, mudando apenas `status`.
 
 ## Scripts
 
