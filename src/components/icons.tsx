@@ -75,3 +75,4 @@ export const CloudOffIcon = (props: SVGProps<SVGSVGElement>) => (
     <path d="M5.8 8.8A5 5 0 0 0 7 19h10.2M21 15.5A4.5 4.5 0 0 0 17.5 10h-1.3A7 7 0 0 0 9.4 5.2" />
   </Icon>
 )
+
