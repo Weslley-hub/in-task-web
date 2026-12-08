@@ -9,6 +9,19 @@ Adicionar e editar abrem um formulário em modal, e excluir pede confirmação. 
 
 ## Rodar localmente
 
+### Tudo no Docker (recomendado para demo)
+
+Com o backend em um diretório irmão `../in-task`:
+
+```sh
+cd ../in-task
+docker compose --profile full up --build -d
+```
+
+A UI fica em `http://localhost:5173`. O nginx do front faz proxy de `/api` para o API Gateway, então o browser não precisa chamar a porta 5080 diretamente.
+
+### Só o frontend com Vite
+
 Requer Node 20+ e o backend ([in-task](https://github.com/joaomarcelgomes/in-task)) rodando com `docker compose up --build -d`.
 
 ```sh
